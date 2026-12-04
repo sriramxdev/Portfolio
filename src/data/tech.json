@@ -5,10 +5,9 @@
       "skills": [
         { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
         { "name": "Java", "level": 2, "icon": "skill-icons:java-dark" },
-        { "name": "TypeScript", "level": 2, "icon": "skill-icons:typescript" },
         { "name": "Rust", "level": 1, "icon": "skill-icons:rust" },
-        { "name": "C", "level":2, "icon": "skill-icons:c"},
-        { "name": "Kotlin", "level": 1, "icon": "skill-icons:kotlin-dark" }
+        { "name": "TypeScript", "level": 2, "icon": "skill-icons:typescript" },
+        { "name": "C", "level":2, "icon": "skill-icons:c"}
       ]
     },
     {
@@ -34,13 +33,6 @@
         { "name": "PostgreSQL", "level": 2, "icon": "skill-icons:postgresql-dark" },
         { "name": "MongoDB", "level": 2, "icon": "skill-icons:mongodb" },
         { "name": "Supabase", "level": 1, "icon": "skill-icons:supabase-dark" }
-      ]
-    },
-    {
-      "title": "Mobile Development",
-      "skills": [
-        { "name": "Android SDK", "level": 2, "icon": "skill-icons:androidstudio-dark" },
-        { "name": "Jetpack Compose", "level": 2, "icon": "devicon:jetpackcompose" }
       ]
     },
     {
