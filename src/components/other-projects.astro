@@ -1,0 +1,88 @@
+---
+import { Icon } from 'astro-icon/components';
+import otherProjectsData from '../data/other-projects.json';
+
+interface OtherProject {
+  title: string;
+  description: string;
+  images: string[];
+  tech: string[];
+  platforms: string[];
+  link: string;
+  category: string;
+}
+
+const otherProjects = otherProjectsData as OtherProject[];
+---
+
+{otherProjects.length > 0 && (
+  <section id="other-projects" class="px-4 pb-10 md:px-0">
+    <div class="container mx-auto">
+      <div class="mb-5">
+        <h2 class="text-2xl md:text-3xl font-heading font-bold text-maintext mb-1 flex items-center gap-3">
+          <span class="text-accent">/</span> Other Projects
+        </h2>
+        <p class="text-subtext font-body text-sm">Smaller experiments and side projects.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-start gap-3">
+        {otherProjects.map((project) => (
+          <article
+            tabindex="0"
+            class="other-project-card group rounded-xl border border-accent/10 bg-accent/5 p-4 transition-colors duration-300 hover:border-accent/40 focus-visible:border-accent/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+          >
+            <div>
+              <span class="text-accent text-[9px] uppercase tracking-widest font-bold">{project.category}</span>
+              <h3 class="text-sm font-heading font-semibold text-maintext mt-1">{project.title}</h3>
+            </div>
+
+            <div class="other-project-details">
+              <div class="space-y-3 pt-3">
+                <p class="text-subtext text-xs font-body leading-relaxed">{project.description}</p>
+
+                <div class="flex flex-wrap gap-1.5">
+                  {project.tech.map((item) => (
+                    <span class="rounded-md text-[9px] px-2 py-1 bg-accent/5 border border-accent/10 text-accent/80">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-xs text-accent hover:text-accent/75 transition-colors"
+                >
+                  View project <Icon name="mdi:open-in-new" class="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .other-project-details {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    visibility: hidden;
+    transition: grid-template-rows 300ms ease, opacity 200ms ease, visibility 200ms;
+  }
+
+  .other-project-details > div {
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .other-project-card:hover .other-project-details,
+  .other-project-card:focus-within .other-project-details {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+  }
+</style>

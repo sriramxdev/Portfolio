@@ -1,0 +1,28 @@
+[{
+    "title": "Astride",
+    "description": "A privacy friendly pedometer mobile application built with modern frameworks.",
+    "images": ["A-Stride-icon.png", "#"],
+    "tech": ["Kotlin", "Jetpack Compose", "Privacy by Design"],
+    "platforms": ["android"],
+    "link": "https://a-stride.sriramxdev.me",
+    "category": "Hobbyst App"
+  },
+  {
+    "title": "PDF-JSON Parser",
+    "description": "A simple yet effective parser for extracting structured data from PDF files and converting it to JSON format.",
+    "images": ["pdfparser-01.png", "pdfparser-02.png"],
+    "tech": ["Python", "PyPDF2", "JSON", "Flask"],
+    "platforms": ["web"],
+    "link": "https://pdf-parser-kecex5screzuwt7ibulfik.streamlit.app/",
+    "category": "Data Processing"
+  },
+  {
+  "title": "Utilitorium",
+  "description": "A modular developer workbench housing an expanding collection of high-utility automation scripts, media pipelines, and custom parsers.",
+  "images": ["utilitorium-01.png"],
+  "tech": ["Astro", "Tailwind CSS", "TypeScript", "Python", "Node.js"],
+  "platforms": ["web", "linux", "windows"],
+  "link": "https://github.com/your-username/Utilitorium",
+  "category": "Developer Tools & Utilities"
+  }
+]
