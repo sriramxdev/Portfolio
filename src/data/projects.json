@@ -2,7 +2,7 @@
   {
     "title": "Echo-Sync: Real-Time Edge-Optimized Sign Language Translation System",
     "description": "An end-to-end continuous sign language translator combining a 75-keypoint canonical topology with an ST-GCN foundation model for sub-100ms inference. Leverages kinematic token pruning to maintain real-time performance across variable camera frame rates.",
-    "images": ["echosync-01.png", "echosync-02.png"],
+    "images": ["echosync-01.png"],
     "tech": ["PyTorch", "ST-GCN", "MediaPipe", "OpenCV", "FastAPI", "DynaPrune", "Docker"],
     "platforms": ["web", "edge", "linux"],
     "link": "https://github.com/sriramxdev/Echo-Sync",
