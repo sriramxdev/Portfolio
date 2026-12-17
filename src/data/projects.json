@@ -11,16 +11,16 @@
   {
     "title": "DynaPrune: High-Throughput Kinematic Token Pruning & Coordinate Normalizer",
     "description": "A high-throughput Rust engine that prunes redundant skeletal frames using hand velocity thresholds to minimize inference overhead. Features SIMD-accelerated spatial normalization and cubic spline interpolation with zero-copy Python/C bindings.",
-    "images": ["dynaprune-01.png", "dynaprune-02.png"],
+    "images": ["dynaprune-01.svg", "dynaprune-03.png"],
     "tech": ["Rust", "C/C++ FFI", "PyO3", "SIMD Vectorization", "NumPy C-API", "Mathematical Kinematics"],
     "platforms": ["linux", "windows"],
-    "link": "https://github.com/sriramxdev/dynaprune",
+    "link": "https://crates.io/crates/dynaprune",
     "category": "Systems Engineering / ML Infrastructure"
   },
   {
   "title": "ModelEval: Automated MLOps Benchmarking & CI/CD Gating Pipeline",
   "description": "An automated CI/CD performance-gating engine that benchmarks multi-modal PyTorch and Keras checkpoints on pull requests. Enforces operational SLAs for P95 latency, throughput, peak RSS memory, and binary footprint before merging to production, publishing live telemetry logs.",
-  "images": ["modeleval-01.png", "modeleval-02.png"],
+  "images": ["modeleval-01.png", "modeleval-02.png", "modeleval-03.png", "modeleval-04.png"],
   "tech": ["GitHub Actions", "Pixi", "FastAPI"],
   "platforms": ["web", "github", "linux", "pipe"],
   "link": "https://github.com/sriramxdev/ModelEval",

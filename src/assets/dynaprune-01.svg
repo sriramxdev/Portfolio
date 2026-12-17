@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  <defs>
+    
+    <filter id="sand-neon-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur1" />
+      <feGaussianBlur stdDeviation="6.5" result="blur2" />
+      <feGaussianBlur stdDeviation="14" result="blur3" />
+      <feMerge>
+        <feMergeNode in="blur3" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="wordmark-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur1" />
+      <feGaussianBlur stdDeviation="6" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <radialGradient id="spill-clear-mask" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="47%" stop-color="#ffffff" stop-opacity="0.48" />
+      <stop offset="64%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="85%" stop-color="#ffffff" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <mask id="organic-sand-mask">
+      <rect x="0" y="0" width="1200" height="750" fill="url(#spill-clear-mask)" />
+    </mask>
+
+    
+    <linearGradient id="wordmark-grad" gradientUnits="userSpaceOnUse" x1="270" y1="315" x2="845" y2="460">
+      <stop offset="0%" stop-color="#FED7AA" />
+      <stop offset="40%" stop-color="#FB923C" />
+      <stop offset="85%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#C2410C" />
+    </linearGradient>
+
+    <linearGradient id="ember-thread" gradientUnits="userSpaceOnUse" x1="240" y1="135" x2="960" y2="600">
+      <stop offset="0%" stop-color="#FDBA74" />
+      <stop offset="45%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#C2410C" />
+    </linearGradient>
+
+    <radialGradient id="sand-grain" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFEDD5" />
+      <stop offset="55%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </radialGradient>
+  </defs>
+
+  
+  <g filter="url(#sand-neon-glow)" mask="url(#organic-sand-mask)">
+    <g fill="none" stroke="url(#ember-thread)" stroke-linecap="round">
+      
+      <path d="M 275,185 C 385,228 455,300 540,358" stroke-width="1.25" stroke-opacity="0.9" />
+      <path d="M 318,160 C 412,218 482,285 556,356" stroke-width="0.9" stroke-opacity="0.75" />
+      <path d="M 250,228 C 362,262 440,318 530,365" stroke-width="1.1" stroke-opacity="0.85" />
+      <path d="M 352,202 C 432,248 496,308 564,361" stroke-width="0.7" stroke-dasharray="3 3" />
+      <path d="M 302,248 C 396,284 468,328 546,367" stroke-width="0.8" />
+
+      
+      <path d="M 468,150 C 500,225 546,285 584,348" stroke-width="1.1" stroke-opacity="0.85" />
+      <path d="M 516,136 C 536,218 568,285 594,346" stroke-width="0.85" />
+      <path d="M 562,165 C 574,236 588,295 600,346" stroke-width="0.7" stroke-dasharray="2 3" />
+      <path d="M 624,146 C 616,225 608,288 605,346" stroke-width="0.95" />
+      <path d="M 670,175 C 648,242 628,298 615,348" stroke-width="0.75" />
+
+      
+      <path d="M 768,168 C 718,236 670,298 634,354" stroke-width="1.15" stroke-opacity="0.85" />
+      <path d="M 820,200 C 750,256 692,308 644,358" stroke-width="0.9" />
+      <path d="M 864,240 C 778,284 712,325 656,364" stroke-width="1.2" stroke-opacity="0.9" />
+      <path d="M 796,224 C 738,272 686,316 640,358" stroke-width="0.65" stroke-dasharray="3 3" />
+
+      
+      <path d="M 926,308 C 828,325 745,348 672,368" stroke-width="1.25" stroke-opacity="0.9" />
+      <path d="M 958,348 C 852,355 756,364 676,373" stroke-width="1.0" />
+      <path d="M 908,390 C 815,384 738,378 672,376" stroke-width="0.85" />
+      <path d="M 942,426 C 838,408 748,392 668,380" stroke-width="1.1" stroke-opacity="0.8" />
+      <path d="M 872,368 C 792,368 726,372 670,375" stroke-width="0.65" stroke-dasharray="2 3" />
+
+      
+      <path d="M 836,488 C 764,452 704,420 652,388" stroke-width="1.15" />
+      <path d="M 782,530 C 728,480 680,435 638,392" stroke-width="0.9" />
+      <path d="M 728,558 C 688,498 652,446 624,396" stroke-width="0.75" stroke-opacity="0.8" />
+      <path d="M 806,508 C 746,466 694,426 646,390" stroke-width="0.65" stroke-dasharray="3 3" />
+
+      
+      <path d="M 648,584 C 630,516 615,455 608,400" stroke-width="1.0" />
+      <path d="M 594,600 C 596,528 598,462 600,400" stroke-width="1.2" stroke-opacity="0.85" />
+      <path d="M 544,570 C 564,508 581,452 592,400" stroke-width="0.8" />
+      <path d="M 498,548 C 534,492 562,444 581,396" stroke-width="0.95" />
+
+      
+      <path d="M 412,580 C 474,516 525,456 568,394" stroke-width="1.25" stroke-opacity="0.9" />
+      <path d="M 360,540 C 438,488 502,438 558,390" stroke-width="1.05" />
+      <path d="M 322,498 C 410,460 484,422 548,386" stroke-width="0.85" />
+      <path d="M 384,516 C 454,474 512,432 562,388" stroke-width="0.65" stroke-dasharray="2 3" />
+
+      
+      <path d="M 268,422 C 368,404 456,392 534,380" stroke-width="1.15" stroke-opacity="0.85" />
+      <path d="M 240,372 C 350,374 450,375 532,375" stroke-width="1.3" stroke-opacity="0.95" />
+      <path d="M 276,324 C 376,342 462,358 534,370" stroke-width="0.9" />
+      <path d="M 314,350 C 402,360 474,368 534,373" stroke-width="0.65" stroke-dasharray="3 3" />
+    </g>
+
+    
+    <g stroke="#EA580C" stroke-width="0.65" stroke-opacity="0.55" fill="none">
+      <polyline points="250,228 275,185 318,160 352,202 302,248 250,228" />
+      <polyline points="468,150 516,136 562,165 624,146 670,175" />
+      <polyline points="768,168 820,200 864,240 926,308 958,348 942,426 908,390 926,308" />
+      <polyline points="836,488 782,530 728,558 648,584 594,600 544,570 498,548 412,580" />
+      <polyline points="412,580 360,540 322,498 268,422 240,372 276,324 314,350 268,422" />
+    </g>
+
+    
+    <g fill="url(#sand-grain)" stroke="#FFEDD5" stroke-width="0.65">
+      <circle cx="275" cy="185" r="3.8" />
+      <circle cx="250" cy="228" r="3.2" />
+      <circle cx="468" cy="150" r="3.5" />
+      <circle cx="516" cy="136" r="3.0" />
+      <circle cx="768" cy="168" r="3.6" />
+      <circle cx="864" cy="240" r="3.8" />
+      <circle cx="926" cy="308" r="4.0" />
+      <circle cx="958" cy="348" r="3.4" />
+      <circle cx="942" cy="426" r="3.6" />
+      <circle cx="836" cy="488" r="3.5" />
+      <circle cx="782" cy="530" r="3.2" />
+      <circle cx="594" cy="600" r="3.8" />
+      <circle cx="412" cy="580" r="4.0" />
+      <circle cx="360" cy="540" r="3.4" />
+      <circle cx="268" cy="422" r="3.6" />
+      <circle cx="240" cy="372" r="4.1" />
+    </g>
+
+    
+    <g fill="#FB923C" opacity="0.72">
+      <circle cx="228" cy="204" r="1.4" />
+      <circle cx="248" cy="262" r="1.3" />
+      <circle cx="304" cy="144" r="1.2" />
+      <circle cx="378" cy="176" r="1.5" />
+      <circle cx="452" cy="132" r="1.2" />
+      <circle cx="500" cy="116" r="1.4" />
+      <circle cx="582" cy="130" r="1.2" />
+      <circle cx="652" cy="138" r="1.3" />
+      <circle cx="744" cy="150" r="1.2" />
+      <circle cx="798" cy="166" r="1.4" />
+      <circle cx="894" cy="266" r="1.5" />
+      <circle cx="948" cy="282" r="1.2" />
+      <circle cx="980" cy="328" r="1.3" />
+      <circle cx="974" cy="378" r="1.4" />
+      <circle cx="920" cy="456" r="1.4" />
+      <circle cx="818" cy="542" r="1.2" />
+      <circle cx="756" cy="574" r="1.4" />
+      <circle cx="692" cy="590" r="1.3" />
+      <circle cx="624" cy="614" r="1.2" />
+      <circle cx="562" cy="602" r="1.4" />
+      <circle cx="454" cy="594" r="1.3" />
+      <circle cx="380" cy="590" r="1.4" />
+      <circle cx="290" cy="478" r="1.5" />
+      <circle cx="238" cy="442" r="1.3" />
+      <circle cx="215" cy="400" r="1.2" />
+      <circle cx="224" cy="342" r="1.4" />
+    </g>
+  </g>
+
+  
+  
+  <g filter="url(#wordmark-glow)" stroke="url(#wordmark-grad)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    
+    <circle cx="274" cy="318" r="3.4" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 288,318 L 306,318 C 330,318 342,334 342,364 C 342,394 330,410 306,410 L 274,410 L 274,332" stroke-width="6.5" />
+
+    
+    <circle cx="360" cy="346" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 365,360 L 382,404 M 404,346 L 374,426 C 370,434 364,436 356,436" stroke-width="6" />
+
+    
+    <circle cx="424" cy="346" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 424,360 L 424,410 M 424,366 C 424,352 434,346 446,346 C 458,346 468,354 468,368 L 468,410" stroke-width="6" />
+
+    
+    <circle cx="492" cy="356" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 505,347 C 508,346 511,346 514,346 C 525,346 532,353 532,365 L 532,410" stroke-width="6" />
+    <path d="M 532,376 L 508,376 C 494,376 488,383 488,393 C 488,404 496,410 509,410 C 521,410 528,404 532,396" stroke-width="6" />
+
+    
+    <circle cx="554" cy="346" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 554,360 L 554,456" stroke-width="6.5" />
+    <path d="M 554,358 C 562,348 570,346 579,346 C 592,346 600,358 600,378 C 600,398 592,410 579,410 C 570,410 562,408 554,398" stroke-width="6" />
+
+    
+    <circle cx="618" cy="346" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 618,360 L 618,410" stroke-width="6" />
+    <path d="M 618,366 C 622,352 632,346 644,346 L 650,346" stroke-width="6" />
+
+    
+    <circle cx="668" cy="346" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 668,360 L 668,388 C 668,402 678,410 690,410 C 702,410 712,402 712,388 L 712,346 L 712,410" stroke-width="6" />
+
+    
+    <circle cx="732" cy="346" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 732,360 L 732,410 M 732,366 C 732,352 742,346 754,346 C 766,346 776,354 776,368 L 776,410" stroke-width="6" />
+
+    
+    <circle cx="796" cy="378" r="3.2" fill="#FFEDD5" stroke="#F97316" stroke-width="2" />
+    <path d="M 810,378 L 840,378 C 840,358 831,346 818,346 C 804,346 796,358 796,378 C 796,398 805,410 820,410 C 829,410 836,406 840,400" stroke-width="6" />
+
+  </g>
+</svg>
