@@ -34,7 +34,7 @@
       "title": "Web & Infrastructure",
       "skills": [
         { "name": "Astro", "level": 2, "icon": "devicon:astro" },
-        { "name": "Tailwind CSS", "level": 2, "icon": "devicon:tailwindcss" },
+        { "name": "Tailwind CSS", "level": 1, "icon": "devicon:tailwindcss" },
         { "name": "Cloudflare Pages", "level": 2, "icon": "devicon:cloudflare" }
       ]
     },
