@@ -41,7 +41,7 @@
     {
       "title": "DevOps & Tooling",
       "skills": [
-        { "name": "Linux (Fedora/Ubuntu)", "level": 3, "icon": "skill-icons:linux-dark" },
+        { "name": "Linux (Fedora/Ubuntu)", "level": 2, "icon": "skill-icons:linux-dark" },
         { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
         { "name": "Podman", "level": 2, "icon": "devicon:podman" },
         { "name": "Git", "level": 2, "icon": "skill-icons:git" },
