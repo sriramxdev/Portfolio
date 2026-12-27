@@ -1,55 +1,53 @@
 {
   "categories": [
     {
-      "title": "Languages & Systems",
+      "title": "Languages",
       "skills": [
         { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
+        { "name": "Rust", "level": 2, "icon": "skill-icons:rust" },
         { "name": "Java", "level": 2, "icon": "skill-icons:java-dark" },
-        { "name": "Rust", "level": 1, "icon": "skill-icons:rust" },
-        { "name": "TypeScript", "level": 2, "icon": "skill-icons:typescript" },
-        { "name": "C", "level":2, "icon": "skill-icons:c"}
+        { "name": "C", "level": 2, "icon": "skill-icons:c" },
+        { "name": "SQL", "level": 2, "icon": "skill-icons:mysql-dark" },
+        { "name": "TypeScript (basic)", "level": 1, "icon": "skill-icons:typescript" },
+        { "name": "Bash", "level": 2, "icon": "skill-icons:bash-dark" }
       ]
     },
     {
-      "title": "AI / ML & LLMs",
+      "title": "AI / ML & Backend",
       "skills": [
-        { "name": "PyTorch", "level": 3, "icon": "skill-icons:pytorch-dark" },
+        { "name": "PyTorch", "level": 2, "icon": "skill-icons:pytorch-dark" },
         { "name": "Scikit-Learn", "level": 3, "icon": "skill-icons:scikitlearn-dark" },
         { "name": "NumPy", "level": 3, "icon": "devicon:numpy" },
-        { "name": "Hugging Face Spaces", "level": 2, "icon": "devicon:huggingface" },
-        { "name": "Ollama (Local LLMs)", "level": 1, "icon": "simple-icons:ollama" }
-      ]
-    },
-    {
-      "title": "Backend & APIs",
-      "skills": [
+        { "name": "Hugging Face", "level": 2, "icon": "devicon:huggingface" },
         { "name": "FastAPI", "level": 2, "icon": "skill-icons:fastapi" },
-        { "name": "Streamlit", "level": 3, "icon": "devicon:streamlit" }
+        { "name": "Pydantic v2", "level": 2, "icon": "simple-icons:pydantic" }
       ]
     },
     {
-      "title": "Database & Storage",
+      "title": "Databases & Storage",
       "skills": [
-        { "name": "PostgreSQL", "level": 2, "icon": "skill-icons:postgresql-dark" },
         { "name": "MongoDB", "level": 2, "icon": "skill-icons:mongodb" },
-        { "name": "Supabase", "level": 1, "icon": "skill-icons:supabase-dark" }
+        { "name": "MySQL", "level": 2, "icon": "skill-icons:mysql-dark" }
       ]
     },
     {
       "title": "Web & Infrastructure",
       "skills": [
-        { "name": "Astro Framework", "level": 2, "icon": "devicon:astro" },
+        { "name": "Astro", "level": 2, "icon": "devicon:astro" },
         { "name": "Tailwind CSS", "level": 2, "icon": "devicon:tailwindcss" },
         { "name": "Cloudflare Pages", "level": 2, "icon": "devicon:cloudflare" }
       ]
     },
     {
-      "title": "DevOps & Core Engineering",
+      "title": "DevOps & Tooling",
       "skills": [
-        { "name": "Docker / Podman", "level": 3, "icon": "skill-icons:docker" },
-        { "name": "Git & GitHub", "level": 3, "icon": "skill-icons:github-dark" },
         { "name": "Linux (Fedora/Ubuntu)", "level": 3, "icon": "skill-icons:linux-dark" },
-        { "name": "Bash Shell Scripting", "level": 2, "icon": "skill-icons:bash-dark" }
+        { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
+        { "name": "Podman", "level": 2, "icon": "devicon:podman" },
+        { "name": "Git", "level": 2, "icon": "skill-icons:git" },
+        { "name": "GitHub Actions", "level": 2, "icon": "skill-icons:githubactions-dark" },
+        { "name": "Pixi", "level": 2, "icon": "simple-icons:condaforge" },
+        { "name": "Maturin", "level": 2, "icon": "skill-icons:rust" }
       ]
     }
   ]
